@@ -224,26 +224,6 @@
   "first_views": 41,
   "watch_hits": []
  },
- "G4Rk3N59-cc": {
-  "video_id": "G4Rk3N59-cc",
-  "title": "무림맹 코앞에 객잔을 차린 천마 [무협 웹소설 객잔 주인이 천마를 숨김 1~25화]",
-  "channel_id": "UCGU9VhG9MTXEusde4MwNxiQ",
-  "channel": "밤툰",
-  "published_at": "2026-11-23T15:40:15Z",
-  "published_kst": "2026-11-24T00:40:15+09:00",
-  "pub_hour_kst": 0,
-  "pub_weekday_kst": 1,
-  "duration_s": 5370,
-  "format": "롱폼",
-  "topic": "리뷰·감상",
-  "topics": [
-   "리뷰·감상"
-  ],
-  "subs": 248,
-  "first_seen": "2026-11-26T13:53+09:00",
-  "first_views": 59494,
-  "watch_hits": []
- },
  "ZcdnO2lH0ME": {
   "video_id": "ZcdnO2lH0ME",
   "title": "아는 맛이 원래 더 맛있음.. 플레이어 먼치킨 판타지 웹툰 추천!! #웹툰추천 #카카오페이지웹툰 #먼치킨 #판타지웹툰 #먼치킨웹툰 #액션웹툰 #플레이어 #회귀물 #성좌물 #게임웹툰",
@@ -1893,6 +1873,47 @@
   "subs": 638,
   "first_seen": "2026-12-07T23:59+09:00",
   "first_views": 1002,
+  "watch_hits": []
+ },
+ "ocSNpwkGWwg": {
+  "video_id": "ocSNpwkGWwg",
+  "title": "완결&장편 만들려다가.. 너무 길어져서 장편 로판 추천!! #카카오페이지웹툰 #웹툰순위 #웹툰더빙 #웹툰추천 #로판추천 #로판웹툰 #시즌완결 #장편로판 #100화이상 #카카페",
+  "channel_id": "UCionyX8caKuqQvb-lrPnlpg",
+  "channel": "웹툰봐쏘_웹쏘",
+  "published_at": "2026-12-05T09:15:28Z",
+  "published_kst": "2026-12-05T18:15:28+09:00",
+  "pub_hour_kst": 18,
+  "pub_weekday_kst": 5,
+  "duration_s": 55,
+  "format": "쇼츠",
+  "topic": "추천·큐레이션",
+  "topics": [
+   "추천·큐레이션",
+   "플랫폼·시장 동향"
+  ],
+  "subs": 437,
+  "first_seen": "2026-12-08T13:12+09:00",
+  "first_views": 63508,
+  "watch_hits": []
+ },
+ "Teyi9Eqm_vw": {
+  "video_id": "Teyi9Eqm_vw",
+  "title": "한 겨울에도 꽃이핀다면-#웹소설 #kdrama #첫사랑 #로맨스 #쇼츠 #연인파트2",
+  "channel_id": "UCJRrZuXUVdeA7XDQ7uRP00A",
+  "channel": "쩡이달빛서재",
+  "published_at": "2026-12-06T14:31:37Z",
+  "published_kst": "2026-12-06T23:31:37+09:00",
+  "pub_hour_kst": 23,
+  "pub_weekday_kst": 6,
+  "duration_s": 11,
+  "format": "쇼츠",
+  "topic": "추천·큐레이션",
+  "topics": [
+   "추천·큐레이션"
+  ],
+  "subs": 32,
+  "first_seen": "2026-12-08T13:12+09:00",
+  "first_views": 1182,
   "watch_hits": []
  }
 }
