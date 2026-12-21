@@ -1,45 +1,4 @@
 {
- "SAIr_8Digww": {
-  "video_id": "SAIr_8Digww",
-  "title": "웹소설 첫 작품, 어디에 올려야 할까?",
-  "channel_id": "UCa1rwDbkuwC6qx4FEB7j9Qw",
-  "channel": "진문아카데미",
-  "published_at": "2026-12-07T11:00:21Z",
-  "published_kst": "2026-12-07T20:00:21+09:00",
-  "pub_hour_kst": 20,
-  "pub_weekday_kst": 0,
-  "duration_s": 31,
-  "format": "쇼츠",
-  "topic": "작가 후기·창작기",
-  "topics": [
-   "작가 후기·창작기",
-   "플랫폼·시장 동향"
-  ],
-  "subs": 638,
-  "first_seen": "2026-12-07T23:59+09:00",
-  "first_views": 1002,
-  "watch_hits": []
- },
- "-DVjo6ygUE0": {
-  "video_id": "-DVjo6ygUE0",
-  "title": "시골 객잔 주인으로 숨어 살던 천하제일 고수가 전쟁이 터지자 주방 일 하던 서른 살이라며 병사로 지원했다 [무협 웹소설 소무전기 1~25화]",
-  "channel_id": "UCvKirkcJnidAbPG30TkyOkw",
-  "channel": "무림84대",
-  "published_at": "2026-12-07T08:00:24Z",
-  "published_kst": "2026-12-07T17:00:24+09:00",
-  "pub_hour_kst": 17,
-  "pub_weekday_kst": 0,
-  "duration_s": 3025,
-  "format": "롱폼",
-  "topic": "플랫폼·시장 동향",
-  "topics": [
-   "플랫폼·시장 동향"
-  ],
-  "subs": 7440,
-  "first_seen": "2026-12-11T08:56+09:00",
-  "first_views": 350790,
-  "watch_hits": []
- },
  "VICcMoIKh8s": {
   "video_id": "VICcMoIKh8s",
   "title": "식천정 - 제 5회: 식천정 제5화: 살의에 잠식된 예한, 참살의 시작",
@@ -99,26 +58,6 @@
   "subs": 16900,
   "first_seen": "2026-12-11T08:56+09:00",
   "first_views": 1012,
-  "watch_hits": []
- },
- "gLGgYuoOxSg": {
-  "video_id": "gLGgYuoOxSg",
-  "title": "[무협 오디오북] 서 푼짜리 진경 1~10화 몰아듣기 | 잠잘 때 듣는 무협",
-  "channel_id": "UCJOS0PnT2NbEwcsbLvfdUCA",
-  "channel": "아거이빨",
-  "published_at": "2026-12-07T13:00:36Z",
-  "published_kst": "2026-12-07T22:00:36+09:00",
-  "pub_hour_kst": 22,
-  "pub_weekday_kst": 0,
-  "duration_s": 10434,
-  "format": "롱폼",
-  "topic": "플랫폼·시장 동향",
-  "topics": [
-   "플랫폼·시장 동향"
-  ],
-  "subs": 366,
-  "first_seen": "2026-12-11T08:56+09:00",
-  "first_views": 28550,
   "watch_hits": []
  },
  "U1T71dtVTPk": {
@@ -2406,6 +2345,26 @@
   "subs": 141,
   "first_seen": "2026-12-21T08:20+09:00",
   "first_views": 3084,
+  "watch_hits": []
+ },
+ "FImSj774ONo": {
+  "video_id": "FImSj774ONo",
+  "title": "40조 비트코인 주인이 1,000원 영수증을 내밀자 한 번도 안 웃던 세무사가 한숨부터 쉬었다 #숏드라마 #웹소설 #비트코인",
+  "channel_id": "UCbIguiW9JvL5-lwSiGyk5lA",
+  "channel": "쓸쓸한배 AI 스튜디오",
+  "published_at": "2026-12-19T09:00:29Z",
+  "published_kst": "2026-12-19T18:00:29+09:00",
+  "pub_hour_kst": 18,
+  "pub_weekday_kst": 5,
+  "duration_s": 93,
+  "format": "숏폼(4분 이하)",
+  "topic": "플랫폼·시장 동향",
+  "topics": [
+   "플랫폼·시장 동향"
+  ],
+  "subs": 45,
+  "first_seen": "2026-12-21T23:53+09:00",
+  "first_views": 1240,
   "watch_hits": []
  }
 }
